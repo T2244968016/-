@@ -1,0 +1,15 @@
+{
+  "hash": "c64ce1b8",
+  "configHash": "20e0e44b",
+  "lockfileHash": "11b439c6",
+  "browserHash": "4cd0de59",
+  "optimized": {
+    "ws": {
+      "src": "../../../../../../../../node_modules/ws/browser.js",
+      "file": "ws.js",
+      "fileHash": "399f8afb",
+      "needsInterop": true
+    }
+  },
+  "chunks": {}
+}
